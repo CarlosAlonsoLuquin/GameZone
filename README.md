@@ -117,7 +117,7 @@ lib/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Reniery-LB/GameZone.git
+git clone https://github.com/CarlosAlonsoLuquin/GameZone
 cd GameZone
 ```
 
